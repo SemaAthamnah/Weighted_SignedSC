@@ -4,12 +4,6 @@
 **Email:** athamnah@msu.edu  
 **Affiliation:** Department of Biomedical Engineering, Michigan State University
 
-## Method Overview
-
-![WS-SCML overview](images/WS_SCML.jpg)
-
-*Weighted Signed Spectral Clustering of Multilayer networks (WS-SCML). Each layer is represented by its normalized positive adjacency and normalized negative Laplacian. Layers are combined with learned nonnegative weights, and the community embedding and layer weights are updated alternately.*
-
 ## Publication
 
 Sema Athamnah and Selin Aviyente, *Weighted Community Detection for Signed Multilayer Brain Networks.*
@@ -22,8 +16,6 @@ Citation details and DOI will be added when available.
 
 - `WS_SCML.m` — Run WS-SCML on SSBM data at each noise level, select the best `alpha_1` by NMI, and display NMI, ARI, and optimal `alpha_1` plots.
 - `SSBM_data.mat` — Signed multilayer SSBM networks (`SSBM_1` to `SSBM_5`, one per noise level; 5 layers, 300 nodes each) and ground-truth labels `GT`.
-- `images/WS_SCML.jpg` — Method overview figure.
-
 ## Usage
 
 1. Open MATLAB and set the current folder to the repository root.
